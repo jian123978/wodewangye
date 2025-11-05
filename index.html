@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+        }
+        .yijihezi{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            width: 400px;
+            height: 700px;
+            margin: auto;
+        }
+        .yijiliebiao{
+            width: 100px;
+            height: 200px;
+        }
+        .yijiliebiao>li{
+            float: left;
+            background-color: #eee;
+            width: 100px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 3px;
+            border-radius: 5px;
+        }
+        .q1{
+            position: absolute;
+        }
+        .q2{
+            position: relative;
+            top: 120px;
+        }
+        .erjihezi1{
+            width: 120px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 96px;
+            display: none;
+        }
+        .erjihezi2{
+            width: 120px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 96px;
+            top: -60px;
+            display: none; 
+        }
+        .erjihezi3{
+            width: 120px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 918px;
+            display: none;
+        }
+        .ejbg1,.ejbg2,.ejbg3{
+            padding: 0;
+        }
+        .ejbg1>li,.ejbg2>li,.ejbg3>li{
+            display: flex;
+            list-style: none;
+            justify-content: center;
+            margin: 12px;
+        }
+        .yijiliebiao>li:hover>.erjihezi1{
+            display: block;
+        }
+        .yijiliebiao>li:hover>.erjihezi2{
+            display: block;
+        }
+        .yijiliebiao>li:hover>.erjihezi3{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li class="q1">
+                <a href="#">薛之谦</a>
+                <div class="erjihezi1">
+                    <ul class="ejbg1">
+                        <li><a href="#">《演员》</a></li>
+                        <li><a href="#">《湖泊》</a></li>
+                        <li><a href="#">《崇拜》</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li class="q2">
+                <a href="#">林俊杰</a>
+                <div class="erjihezi2">
+                    <ul class="ejbg2">
+                        <li><a href="#">《美人鱼》</a></li>
+                        <li><a href="#">《江南》</a></li>
+                        <li><a href="#">《愿与愁》</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li class="q3">
+                <a href="#">周杰伦</a>
+                <div class="erjihezi3">
+                    <ul class="ejbg3">
+                        <li><a href="#">《晴天》</a></li>
+                        <li><a href="#">《搁浅》</a></li>
+                        <li><a href="#">《稻香》</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
